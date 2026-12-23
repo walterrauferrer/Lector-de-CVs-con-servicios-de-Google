@@ -1,0 +1,15 @@
+{
+  "timeZone": "America/Argentina/Buenos_Aires",
+  "dependencies": {
+    "libraries": [
+      {
+        "userSymbol": "Motor",
+        "libraryId": "REEMPLAZAR_CON_SCRIPT_ID_DEL_MOTOR",
+        "version": "1",
+        "developmentMode": true
+      }
+    ]
+  },
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8"
+}

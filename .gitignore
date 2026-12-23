@@ -1,0 +1,38 @@
+# Credentials & local clasp / environment config
+.env
+.env.*
+.clasp.json
+.clasprc.json
+*.credentials.json
+credentials.json
+token.json
+
+# Third-party agent skills & archives
+.skills/
+*.zip
+*.tar.gz
+
+# CVs, candidate data & outputs (never commit personal data)
+cvs/
+data/
+output/
+exports/
+*.pdf
+*.doc
+*.docx
+*.csv
+*.xlsx
+*.xls
+*.log
+
+# Dependencies & build artifacts
+node_modules/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
